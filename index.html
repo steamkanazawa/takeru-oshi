@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>推し紹介サイト</title>
+</head>
+
+<style>
+    body {
+        background-color: #fff9b2;
+        color: #333333;
+        text-align: center;
+    }
+
+    h1 {
+        background-color: #ffffff;
+        color: burlywood;
+    }
+
+    ul {
+        background-color: #ffffff;
+        color: cyan;
+        display: inline-block;
+        text-align: left;
+    }
+</style>
+
+<body>
+    <h1>推し文具紹介：orenznero</h1>
+    <p>僕が買った一番初めの本格文房具orenzneroについて紹介します。</p>
+    <h2>この文房具を購入した理由</h2>
+    <ul>
+        <li>メタルでかっこいい</li>
+        <li>芯がほぼ絶対に折れない</li>
+        <li>芯が自動射出してくれる</li>
+    </ul>
+    <br>
+    <img src="https://m.media-amazon.com/images/I/51APmXEqfhL._AC_UF1000,1000_QL80_.jpg" alt="orenzneroの写真" width="400">
+
+    <p>
+        もっと詳しくしりたい人は、
+        <a href="https://www.pentel.co.jp/products/mechanicalpencil/orenznero/" target="_blank">orenzneroの紹介</a>をチェック！
+
+
+    </p>
+
+    <hr>
+    <h2>文房具クイズ</h2>
+    <p>昔消しゴムとして使われていたものはなんだ？</p>
+    <button onclick="check('パン')">
+        パン
+    </button>
+
+    <button onclick="check('チーズ')">
+        チーズ
+    </button>
+
+    <button onclick="check('牛の皮')">
+        牛の皮
+    </button>
+
+</body>
+
+</html>
+
+
+<script>
+    function check(kaitou) {
+        if (kaitou === "パン") {
+            alert("正解！");
+        } else {
+            alert("残念！");
+        }
+    }
+</script>
